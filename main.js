@@ -498,7 +498,7 @@ async function handleMessages(sock, messageUpdate, printLog) {
             case userMessage === '.settings':
                 await settingsCommand(sock, chatId, message);
                 break;
-            case userMessage === '.runtime':
+            case userMessage === '.runtime', '.uptime':
                 await runtimeCommand(sock, chatId, message);
                 break;
             case userMessage.startsWith('.mode'):
