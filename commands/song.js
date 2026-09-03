@@ -495,10 +495,10 @@ _✨ Search • Download • Enjoy_`
 
 const tags = {
 title: video?.title?.trim() || '♪ 𝐕ɪʙᴇ 𝐁ʏ 𝐋ꜱ',
-artist: '𝐋ɪ፝֟፝ɴᴜꪎ 𝐒ᴇ𝚁 ⺓',
-album: '𝐋ɪ፝֟፝ɴᴜꪎ 𝐒ᴇ𝚁 ⺓',
-performerInfo: '𝐋ɪ፝֟፝ɴᴜꪎ 𝐒ᴇ𝚁 ⺓',
-image: './assets/bot_image.jpg'
+artist: '𝕷𝖎𝖓𝖚𝖝 🤍🧃!',
+album: '𝕷𝖎𝖓𝖚𝖝 🤍🧃!',
+performerInfo: '𝕷𝖎𝖓𝖚𝖝 🤍🧃!',
+image: './assets/music_img.jpg'
 };
 
 NodeID3.write(tags, tempFile);
